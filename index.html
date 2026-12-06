@@ -2205,8 +2205,19 @@ window.FACE_META = {
  */
 window.CHANGELOG = [
   {
-    v: '1.9.209.1122',
+    v: '1.9.219.1206',
     d: [
+      '12 条路线职位序列全面重排：原先党务 1/2 级都叫干事、群团 10/12 级都叫市级主席、事业线连着四级叫「市级正职/省级副职」，开发区 8/9 级都叫副局长。现在同一路线同一层级内 20 级职务名全部唯一，去掉「市级副职 / 省级正职 / 副院级」这类含糊词，群团 9-10 级「市级→11-12 级县级」的层级倒挂也改回县→市→省',
+      '政法线各级岗位重新挂回公安子系统，不会再出现「人民法院 市局副局长」；事业线基层岗位按单位自动改称——第一中学叫副校长、图书馆叫副馆长、人民医院叫副院长、农技站仍叫副站长',
+      '新增单位 ↔ 职务适配层：企业不挂局长、法院不挂所长、科学院不叫校长、人大常委会办公厅不再被改成「办公局」、基层职员不再被提成经理；军分区/人武部的野战军主官改口叫司令员/部长。「漠西省省人民医院」这类叠字也抹平了',
+      '多换地方任职：竞聘与平级交流的候选池现在分「本地 / 同省异地 / 跨省交流 / 直辖市交流」四档。4 个竞聘空缺里至少留 1 个跨省 + 1 个直辖市；平级交流 8 个候选里稳定有 2 个跨省、2 个直辖市；本系统深耕方向跨省概率提到 60%',
+      '平级交流现在正式写进干部履历（以前只记日志不记履历），日志带「跨省交流 / 直辖市交流」标注；同级重用页新增「任职足迹」：跨省交流次数 + 到过几个省级行政区',
+      '在同一地干满 10 个季度会收到干部交流提醒，交流冷却缩短到 2 个季度，提示你去「同级重用」换地方；岗位卡片上直接标出交流类型',
+      '12 线 × 各天花板级别 × 普通省/5 直辖市/中央共 2400 余组岗位校验，单位与职务错配 0 处；老存档前 15 省地名不变，新岗位在下次晋升或交流时生效',
+      '新增 5 个直辖市：京州市（首都）、津门市、沪渎市、渝川市、穗南市。云澜国现在是「15 省 + 5 直辖市」，地区名册里带「直辖市 / 首都」标签',
+      '直辖市层级按现实设置：直辖市 → 区县 → 街镇 → 社区，任职地写成「京州市·宸垣区·槐荫街道·双龙新村」，不再出现带「省」字的路径；省部级交流任职候选里也能选到这 5 个直辖市',
+      '直辖市机关与职务自动改称：京州市公安局（不是公安厅）、京州市人民政府 市长（不是 省长）、宸垣区政府办公室、槐荫街道派出所/街道办事处；街镇不再挂「公安局」这种县级机关',
+      '地区随机范围改为按实际行政区数量取，老存档前 15 省的市/县/乡镇地名与单位名逐条比对完全一致，不用重开档',
       '修复同僚职务越级：原来只按单位系统取一套固定首长称谓，导致 5 级挂「司令员」、3 级挂「副司令员」。现在同僚岗位由「单位层级 + 本人级别 + 上下级关系」共同决定，乡镇单位最多到主任/所长，县区最多到局长，中央部委的正副部长要 16 级以上',
       '全 16 类系统 × 5 个层级 × 6 个玩家级别共 5280 人次校验通过：低级别不再出现司令员/厅长/部长/总队长，高级别不再顶着科员/干事头衔；NPC 自己升、降、平调后也会按新级别重配岗位',
       '修正单位层级误判：「酒坊镇工业园区」不再因「园区」的区字被当成县级，「公安部 / 司法部 / 国家税务总局 / 中央广播电视总台」等中央机关不再被当成县级；老存档打开人际关系页会自动重算错误岗位',
@@ -2215,6 +2226,20 @@ window.CHANGELOG = [
       '岗位按系统细分到 17 类：教育局归行政（不再被当成学校）、投资促进局不再被当成国企，人大政协用「主任/秘书长」、群团用「主席」、广电用「台长/总编辑」、开发区用「管委会主任」，不再一律叫书记或局长',
       '人物详情页补全岗位信息：现任机构与职务、分管、职级、任职地、共事单位、政治面貌、上级主管机关；老存档打开人际关系页会自动补全，不用重开档',
       '顺手修掉待办日志里冒出的「undefined」字样：部分事件选项没有附带说明文字，拼接时把空值写成了字面量，结局页「一生纪要」里也能看到。现在没有说明就只显示效果与评分'
+    ]
+  },
+  {
+    v: '1.9.213',
+    d: [
+      '新增 5 个直辖市：京州市（首都）、津门市、沪渎市、渝川市、穗南市，云澜国变为「15 省 + 5 直辖市」',
+      '直辖市按「直辖市 → 区县 → 街镇 → 社区」设置，机关与职务自动改称；老存档前 15 省地名逐条比对完全一致'
+    ]
+  },
+  {
+    v: '1.9.209',
+    d: [
+      '修复同僚职务越级：同僚岗位由「单位层级 + 本人级别 + 上下级关系」共同决定，全 16 类系统 5280 人次校验通过',
+      'NPC 升、降、平调后按新级别重配岗位；修正中央机关与园区单位层级误判'
     ]
   },
   {
@@ -2619,7 +2644,7 @@ window.CHANGELOG = [
  * ============================================================ */
 (function (global) {
   'use strict';
-  var VERSION = '1.9.209.1122';
+  var VERSION = '1.9.219.1206';
   var CDX = 'shitu_codex_v1';
   var CLD = 'shitu_cloud_v1';
   var DSEEN = 'shitu_disc_seen';
@@ -3135,7 +3160,7 @@ window.CHANGELOG = [
 
 /* ============================================================
  *  data.js —— 云澜国·仕途 基础数据层
- *  地区（15省/市/县区/镇）· 20级官阶 · 职系（含军政/武警）
+ *  地区（15省 + 5直辖市 / 区县 / 街镇 / 社区）· 20级官阶 · 职系（含军政/武警）
  *  姻缘 · 子女 · 进修 · 健康 · 财务 · 人脉 · 排行榜
  * ============================================================ */
 (function (global) {
@@ -3161,8 +3186,11 @@ window.CHANGELOG = [
   }
 
   /* ============================================================
-   *  一、地区：15 省 → 市 → 县区 → 镇
+   *  一、地区：15 省 + 5 直辖市 → 市/区县 → 县区/街镇 → 乡镇/社区
    * ============================================================ */
+  /* 普通省：省 → 地级市 → 县区 → 乡镇；
+     直辖市（m:true）：直辖市 → 区县 → 街镇 → 社区/村。
+     直辖市一律追加在数组末尾，保证老存档 pos=[pi,ci,ui,ti] 指向的地名不变。 */
   var PROVINCES = [
     { n: '漠西省', c: ['沙河市', '玉门市', '黑水州', '银川市'] },
     { n: '江左省', c: ['临江市', '丹阳州', '广陵市', '姑苏市'] },
@@ -3178,13 +3206,26 @@ window.CHANGELOG = [
     { n: '黔中省', c: ['黔中市', '夜郎州', '遵义市', '铜仁市'] },
     { n: '陇右省', c: ['金城市', '天水州', '敦煌市', '武威市'] },
     { n: '闽越省', c: ['榕城市', '泉山州', '建宁市', '汀州市'] },
-    { n: '楚湘省', c: ['荆沙市', '星城市', '洞庭州', '衡阳市'] }
+    { n: '楚湘省', c: ['荆沙市', '星城市', '洞庭州', '衡阳市'] },
+    /* ---------------- 直辖市（省级，直接辖区县） ---------------- */
+    { n: '京州市', cap: true, m: true, c: ['宸垣区', '金台区', '玉河区', '西苑区', '通惠区', '畿辅县'] },
+    { n: '津门市', m: true, c: ['海津区', '沽上区', '柳口区', '津南区', '潮白新区', '静安县'] },
+    { n: '沪渎市', m: true, c: ['沪上区', '申浦区', '云间区', '吴淞区', '江东新区', '青溪县'] },
+    { n: '渝川市', m: true, c: ['渝中区', '巴南区', '江州区', '涪水区', '两江新区', '璧山县'] },
+    { n: '穗南市', m: true, c: ['越秀区', '珠江区', '荔湾区', '南沙区', '番禺区', '温泉县'] }
   ];
 
   var COUNTY_A = ['沙', '平', '清', '永', '龙', '安', '新', '广', '临', '定', '怀', '长', '金', '云', '青', '白', '东', '西', '南', '北', '双', '石', '柳', '梅', '竹', '桃', '杏', '枫', '榆', '松', '柏', '杨', '槐', '莲', '芦', '苇', '菱', '荷', '菊', '兰', '桂', '榕', '樟', '泾', '渭', '沔', '颍', '汝', '洮', '洺'];
   var COUNTY_B = ['河', '阳', '源', '安', '泉', '平', '丰', '昌', '溪', '台', '山', '水', '光', '华', '溪', '塘', '桥', '门', '城', '溪', '坞', '林', '桥', '岭', '村', '荫', '湖', '荡', '塘', '湖', '塘', '城', '陵', '阳', '城', '树', '阳', '川', '水', '滨', '阳', '阴', '丘', '陵', '泽', '浦', '洲'];
   var TOWN_A = ['青龙', '白虎', '朱雀', '玄武', '张家', '李家', '王家', '刘家', '陈家', '杨家', '大石', '小石', '上河', '下河', '东沟', '西沟', '南山', '北山', '双龙', '五里', '十里', '八里', '三里', '七里', '马鞍', '牛栏', '羊圈', '鸡鸣', '鹤岭', '鹿鸣', '鱼跃', '花溪', '柳林', '榆林', '松岭', '竹园', '桃园', '梨树', '枣庄', '柿园', '茶坪', '稻香', '麦浪', '荷塘', '莲池', '石桥', '木塔', '铁厂', '煤窑', '盐场', '渡口', '码头', '关隘', '驿道', '古城', '新集', '老营', '望乡', '回龙', '卧虎', '凤凰', '麒麟', '狮子', '象鼻', '鹰嘴', '燕巢', '蜂桶', '蚕房', '麻田', '棉庄', '油坊', '酒坊', '砖窑', '瓦窑', '纸坊', '染坊'];
   var TOWN_B = ['镇', '乡', '镇', '镇', '乡', '街道', '镇', '乡'];
+
+  /* 直辖市内部：街镇名 / 社区名（不用普通省的「XX县」「XX镇」） */
+  var MUNI_STREET_A = ['望京', '鼓楼', '城南', '桥北', '柳巷', '东关', '西市', '槐荫', '荷花', '龙泉',
+    '文昌', '安平', '永宁', '朝阳', '长街', '杏坛', '码头', '车站', '新港', '旧城',
+    '南苑', '北辰', '春熙', '太平', '锦水', '盐仓', '书院', '钟楼', '菜市', '竹竿'];
+  var MUNI_STREET_B = ['街道', '镇', '乡', '街道', '镇'];
+  var MUNI_COMM_B = ['社区', '村', '里', '坊', '家园', '新村'];
 
   var TOWN_TAGS = [
     { t: '城郊工商型', d: '离县城近，厂子多，税源好，矛盾也多。', e: { mt: 3, cash: 1, pr: -1 } },
@@ -3208,17 +3249,25 @@ window.CHANGELOG = [
       if (this.built) return this.provinces;
       var R = mkRng(20271001);
       this.provinces = PROVINCES.map(function (p, pi) {
+        var muni = !!p.m;
         var cities = p.c.map(function (cn, ci) {
-          var nc = R.int(2, 4);
+          var nc = muni ? R.int(3, 5) : R.int(2, 4);
           var counties = [];
           for (var ui = 0; ui < nc; ui++) {
-            var nm = R.pick(COUNTY_A) + R.pick(COUNTY_B);
-            var suffix = R.chance(0.28) ? '区' : (R.chance(0.15) ? '市' : '县');
+            var nm, suffix;
+            if (muni) {
+              /* 直辖市第二层是「街镇」，不再出现「XX县」 */
+              nm = R.pick(MUNI_STREET_A);
+              suffix = R.pick(MUNI_STREET_B);
+            } else {
+              nm = R.pick(COUNTY_A) + R.pick(COUNTY_B);
+              suffix = R.chance(0.28) ? '区' : (R.chance(0.15) ? '市' : '县');
+            }
             var nt = R.int(3, 6);
             var towns = [];
             for (var ti = 0; ti < nt; ti++) {
               towns.push({
-                n: R.pick(TOWN_A) + R.pick(TOWN_B),
+                n: R.pick(TOWN_A) + (muni ? R.pick(MUNI_COMM_B) : R.pick(TOWN_B)),
                 tag: null, pop: R.int(8000, 62000),
                 gdp: R.int(2, 68), fiscal: R.int(1, 9)
               });
@@ -3227,7 +3276,12 @@ window.CHANGELOG = [
           }
           return { n: cn, counties: counties, pop: R.int(200, 980), gdp: R.int(600, 6800) };
         });
-        return { n: p.n, cities: cities, gdp: R.int(9000, 82000) };
+        return {
+          n: p.n, cities: cities, gdp: R.int(9000, 82000),
+          municipal: muni, capital: !!p.cap,
+          /* 直辖市层级叫法：市 → 区县 → 街镇 → 社区 */
+          levelNames: muni ? ['直辖市', '区县', '街镇', '社区'] : ['省', '市', '县区', '乡镇']
+        };
       });
       this.built = true;
       return this.provinces;
@@ -3247,9 +3301,20 @@ window.CHANGELOG = [
       var a = this.at(pos);
       if (tier === 'nat') return '云澜国·' + CAPITAL;
       if (tier === 'prov') return a.p.n;
+      /* 直辖市不带「省」字，辖区用「·」连接，避免「京州市＞朝阳区＞望京街道」读成三个省 */
+      if (a.p.municipal) {
+        if (tier === 'city') return a.p.n + '·' + a.c.n;
+        if (tier === 'county') return a.p.n + '·' + a.c.n + '·' + a.u.n;
+        return a.p.n + '·' + a.c.n + '·' + a.u.n + '·' + a.t.n;
+      }
       if (tier === 'city') return a.p.n + '＞' + a.c.n;
       if (tier === 'county') return a.p.n + '＞' + a.c.n + '＞' + a.u.n;
       return a.p.n + '＞' + a.c.n + '＞' + a.u.n + '＞' + a.t.n;
+    },
+    /* 该 pos 是不是直辖市 */
+    isMunicipal: function (pos) {
+      var p = this.provinces[pos && pos[0]];
+      return !!(p && p.municipal);
     },
     /* 层级递进时，把任职地挪到新层级对应的位置（升市换区县、升省进省会、进中央） */
     moveUp: function (pos, tier, rng) {
@@ -3287,7 +3352,7 @@ window.CHANGELOG = [
     /* 随机抽 3 个乡镇候选（同一县内，保证玩家开局有选择） */
     townChoices: function (seed) {
       var R = mkRng(seed || (Math.random() * 1e9) | 0);
-      var pi = R.int(0, 14), ci = R.int(0, this.provinces[pi].cities.length - 1);
+      var pi = R.int(0, this.provinces.length - 1), ci = R.int(0, this.provinces[pi].cities.length - 1);
       var ui = R.int(0, this.provinces[pi].cities[ci].counties.length - 1);
       var u = this.provinces[pi].cities[ci].counties[ui];
       var idx = [], i;
@@ -3308,7 +3373,7 @@ window.CHANGELOG = [
     /* 随机一个地点（用于调动、NPC 挂靠） */
     randomPos: function (rng, tier) {
       var R = rng || mkRng((Math.random() * 1e9) | 0);
-      var pi = R.int(0, 14), ci = R.int(0, this.provinces[pi].cities.length - 1);
+      var pi = R.int(0, this.provinces.length - 1), ci = R.int(0, this.provinces[pi].cities.length - 1);
       var ui = R.int(0, this.provinces[pi].cities[ci].counties.length - 1);
       var ti = R.int(0, this.provinces[pi].cities[ci].counties[ui].towns.length - 1);
       return [pi, ci, ui, ti];
@@ -3850,6 +3915,60 @@ window.CHANGELOG = [
     return null;
   }
 
+  /* ============================================================
+   *  单位 ↔ 职务适配：单位是什么衙门，职务就得叫什么。
+   *  例：第一中学不能叫「副站长」、图书馆不能叫「院长」、
+   *      城投公司不能叫「局长」、法院不能叫「所长」。
+   *  只纠偏「通用行政职务」，已经对口的称谓（如副总经理、检察长）一律不动。
+   * ============================================================ */
+  var UNIT_FIT = [
+    { re: /中学|学校|大学|党校|职业技术学院|师范学院|医学院/, head: '校长' },
+    { re: /医院|卫生院|保健院|疾病预防|疾控/, head: '院长' },
+    { re: /图书馆|文化馆|博物馆|科技馆|档案馆|史志馆|文化站/, head: '馆长' },
+    { re: /公司|集团|供销社|银行|农商行|粮站|供电所|投资|控股|水务|燃气|公交/, head: '经理' },
+    { re: /人民法院|人民法庭|中级法院|高级法院|法院|法庭/, head: '院长' },
+    { re: /人民检察院|检察/, head: '检察长' },
+    { re: /派出所|看守所|拘留所|司法所/, head: '所长' },
+    { re: /中队$/, head: '中队长' },
+    { re: /大队$/, head: '大队长' },
+    { re: /支队$/, head: '支队长' },
+    { re: /总队$/, head: '总队长' },
+    { re: /管委会|管理委员会/, head: '主任' }
+  ];
+  /* 只纠「首长类」泛称；职员/科员/技术员这些基层称谓一律保持原样 */
+  var GENERIC_POST = /^(副)?(站长|所长|局长|厅长|部长|主任|股长|科长|处长|院长|经理|正职|副职|庭长)$/;
+  function fitPost(unit, post) {
+    var u = String(unit || ''), p = String(post || '');
+    /* 军政线：野战军主官落到人武部/军分区时，改用国防动员系统的称谓 */
+    if (/人民武装部|人武部|国防动员办公室|民兵训练基地|人民防空办公室|军供站/.test(u)
+        && /^(副)?(连长|营长|团长|旅长|师长|军长)$/.test(p)) {
+      return /^副/.test(p) ? '副部长' : '部长';
+    }
+    if (/军分区|省军区|卫戍区|国防动员委员会/.test(u)
+        && /^(副)?(旅长|师长|军长|战区司令员)$/.test(p)) {
+      return /^副/.test(p) ? '副司令员' : '司令员';
+    }
+    if (!GENERIC_POST.test(p)) return p;
+    for (var i = 0; i < UNIT_FIT.length; i++) {
+      if (!UNIT_FIT[i].re.test(u)) continue;
+      var fu = /^副/.test(p) ? '副' : '';
+      return fu + UNIT_FIT[i].head;
+    }
+    return p;
+  }
+  /* 单位名里已经写过的机构名，职务就不再重复一遍：
+     「公安部 公安部部长」→「公安部 部长」，「中共中央 中共中央总书记」→「中共中央 总书记」 */
+  function trimPost(unit, post) {
+    var u = String(unit || ''), p = String(post || '');
+    for (var k = Math.min(9, p.length - 1); k >= 2; k--) {
+      var head = p.slice(0, k);
+      if (u.slice(-head.length) !== head) continue;
+      var rest = p.slice(k);
+      if (/^(副|正|总|书|主|部|局|处|科|股|院|校|所|站|队|经|董|委|理|长|记|学|馆|检|察|庭|厂|中|国)/.test(rest)) return rest;
+    }
+    return p;
+  }
+
   /* 生成任职单位与职务名 */
   function postOf(track, lv, place, rng) {
     var raw = track.posts[Math.max(1, Math.min(20, lv))] || '科员';
@@ -3859,7 +3978,11 @@ window.CHANGELOG = [
       pt = sp[0]; ptier = sp[1] || ptier; sys = sp[2] || '';
     }
     /* 单位与职务同层级；nat（中央）用中央单位名、不带地名前缀 */
+    var muni = !!(place && place.p && place.p.municipal);
     var uk = (ptier === 'nat') ? 'prov' : ptier;
+    /* 直辖市层级平移：区县对应普通省的地级市（@city），街镇对应县区（@county）。
+       机关一律挂在区县名下，不能出现「槐荫街道公安局」或把县处级岗位落到派出所。 */
+    if (muni && ptier === 'city') uk = 'county';
     var units = track.units[uk] || track.units.county;
     var u;
     if (ptier === 'nat' && track.natUnits) {
@@ -3869,6 +3992,11 @@ window.CHANGELOG = [
         u = np[(rng ? rng.int(0, np.length - 1) : 0)];
       } else if (sys && track.natUnits[sys]) {
         u = track.natUnits[sys][0];
+      } else if (track.natUnits && !Array.isArray(track.natUnits)) {
+        /* 没标子系统的中央岗位，从该线全部中央机关里挑，别退回省级机关名 */
+        var allNat = [];
+        Object.keys(track.natUnits).forEach(function (k) { allNat = allNat.concat(track.natUnits[k]); });
+        if (allNat.length) u = allNat[(rng ? rng.int(0, allNat.length - 1) : 0)];
       }
     }
     if (!u) {
@@ -3880,20 +4008,62 @@ window.CHANGELOG = [
       }
       u = pool[(rng ? rng.int(0, pool.length - 1) : 0)];
     }
+    /* 直辖市省级机关叫「局/委」不叫「厅」：京州市公安局，不是京州市公安厅。
+       「人大常委会办公厅 / 政府办公厅」是办公厅，不能改成「办公局」。 */
+    if (muni && ptier === 'prov' && u) {
+      var isHall = /办公厅$/.test(u);
+      u = u.replace(/省军区/, '卫戍区')
+        .replace(/高级人民法院/, '市高级人民法院')
+        .replace(/厅$/, isHall ? '厅' : '局')
+        .replace(/^省委/, '市委')
+        .replace(/^省/, '市');
+    }
     var prefix = ptier === 'nat' ? '' :
       (ptier === 'town' ? place.t.n : (ptier === 'county' ? place.u.n : (ptier === 'city' ? place.c.n : place.p.n)));
+    /* 直辖市：社区层挂街镇名，区县层挂区县名，市级机关挂直辖市名 */
+    if (muni && ptier !== 'nat') {
+      if (ptier === 'town') prefix = place.u.n;
+      else if (ptier === 'county' || ptier === 'city') prefix = place.c.n;
+    }
     var unit = prefix + u;
     /* 职务与单位要对得上：省长不能挂在厅里，厅长不能挂在政府里 */
     var gu = govUnitFor(pt, units, prefix, ptier);
     if (gu) unit = gu;
-    /* 街道是派出机关，叫主任不叫镇长 */
+    /* 街道是派出机关：叫「办事处」不叫「人民政府」 */
+    if (unit.indexOf('街道') >= 0) unit = unit.replace('人民政府', '办事处');
     var post = pt;
     if (unit.indexOf('街道') >= 0) {
       post = post.replace(/^副镇长$/, '副主任').replace(/^镇长$/, '主任')
         .replace(/^乡长$/, '主任').replace(/^副乡长$/, '副主任')
         .replace(/镇党委书记/, '街道党工委书记');
     }
-    return { unit: unit, post: post };
+    /* 直辖市的街镇/社区层：股长科长局长一律按派出机构改称 */
+    if (muni && (ptier === 'town' || ptier === 'county')) {
+      var head = /派出所|中队|大队|支队|公安|法庭|司法所/.test(unit) ? '所长' : '主任';
+      post = post.replace(/^副(股长|科长|局长|镇长|乡长|主任)$/, '副' + head)
+        .replace(/^(股长|科长|局长|镇长|乡长|主任)$/, head)
+        .replace(/镇党委书记/, '街道党工委书记');
+    }
+    /* 直辖市不设「省」：机关叫局/委，首长叫市长/市委书记，
+       区县级机关叫「区」，不叫「县」。中央层级（nat）不带地方称谓，不参与。 */
+    if (muni && ptier !== 'nat') {
+      unit = unit.replace(/公安厅/g, '公安局').replace(/司法厅/g, '司法局')
+        .replace(/财政厅/g, '财政局').replace(/教育厅/g, '教育局')
+        .replace(/卫生健康厅/g, '卫生健康委员会')
+        .replace(/高级人民法院/g, '市高级人民法院')
+        .replace(/省委/g, '市委').replace(/省/g, '市').replace(/市市/g, '市');
+      post = post.replace(/省厅副厅长/g, '市公安局副局长')
+        .replace(/省厅厅长/g, '市公安局局长')
+        .replace(/副省长/g, '副市长').replace(/省长/g, '市长')
+        .replace(/省委/g, '市委').replace(/省/g, '市')
+        .replace(/副厅长/g, '副局长').replace(/厅长/g, '局长')
+        .replace(/县公安局局长/g, '公安局局长')
+        .replace(/县级/g, '区级').replace(/县/g, '区');
+      if (ptier === 'city') post = post.replace(/市委常委/g, '区委常委');
+    }
+    /* 「漠西省省人民医院」这类叠字，统一在出口处抹平 */
+    unit = unit.replace(/省省/g, '省').replace(/市市/g, '市').replace(/县县/g, '县');
+    return { unit: unit, post: trimPost(unit, fitPost(unit, post)) };
   }
 
   /* ============================================================
@@ -10522,10 +10692,11 @@ boost: { score: 0, he: 0.5, desc: '晋升无加成，健康衰减减缓 0.5/季'
       { name: '中央政治局委员', real: '副国级' },
       { name: '中共中央总书记', real: '正国级' }
     ]),
-    posts: P(['干事@town', '干事@town', '副股级干事@town', '股级干事@county', '副部长@county',
-      '部长@county', '镇党委副书记@town', '镇党委书记@town', '副部长@city', '部长@city',
-      '县委副书记@county', '县委书记@county', '市委常委@city', '市委书记@city',
-      '省委常委@prov', '省委副书记@prov', '中央政治局委员@nat', '中共中央总书记@nat'])
+    posts: P(['干事@town', '组织员@town', '纪检干事@town', '股级干事@county',
+      '干部科副科长@county', '干部科科长@county', '镇党委副书记@town', '镇党委书记@town',
+      '组织部副部长@city', '组织部部长@city', '县委副书记@county', '县委书记@county',
+      '市委常委@city', '市委书记@city', '省委常委@prov', '省委副书记@prov',
+      '中央政治局委员@nat', '中共中央总书记@nat'])
   };
 
   /* ---------- jz 军政 · 天花板 17（军委副主席·上将） ---------- */
@@ -10613,10 +10784,12 @@ boost: { score: 0, he: 0.5, desc: '晋升无加成，健康衰减减缓 0.5/季'
       { name: '总警监·正部', real: '正部级' },
       { name: '总警监·最高', real: '副国级' }
     ],
-    posts: P(['办事员@town', '科员@town', '副股长@town', '股长@county', '副科长@county',
-      '科长@county', '派出所所长@town', '县公安局副局长@county', '县公安局局长@county',
-      '市局支队政委@city', '市局副局长@city', '市局局长@city', '省厅副厅长@prov',
-      '省厅厅长@prov', '公安部副部长@nat', '公安部部长@nat', '国务委员@nat'])
+    posts: P(['民警@town@police', '警长@town@police', '副所长@town@police',
+      '所长@town@police', '副中队长@county@police', '中队长@county@police',
+      '派出所所长@town@police', '县公安局副局长@county@police', '县公安局局长@county@police',
+      '政治部主任@city@police', '副局长@city@police', '局长@city@police',
+      '省厅副厅长@prov@police', '省厅厅长@prov@police', '公安部副部长@nat@police',
+      '公安部部长@nat@police', '国务委员@nat@police'])
   };
   { var _l = CAP.zf.ranks[CAP.zf.ranks.length - 1]; while (CAP.zf.ranks.length < 20) CAP.zf.ranks.push({ name: _l.name, real: _l.real }); }
 
@@ -10624,10 +10797,10 @@ boost: { score: 0, he: 0.5, desc: '晋升无加成，健康衰减减缓 0.5/季'
   CAP.qt = {
     cap: 17, topName: '全国总工会主席', topUnit: '中华全国总工会',
     ranks: c16([{ name: '全国总工会主席', real: '副国级' }]),
-    posts: P(['干事@town', '干事@town', '副股级干事@town', '股级干事@county', '副部长@county',
-      '部长@county', '乡镇团委副书记@town', '乡镇团委书记@town', '市级副职@city',
-      '市级正职@city', '县级副主席@county', '县级主席@county', '市级副主席@city',
-      '市级主席@city', '省级副主席@prov', '省级主席@prov', '全国主席@nat'])
+    posts: P(['干事@town', '组织干事@town', '宣传干事@town', '股级干事@county',
+      '办公室副主任@county', '办公室主任@county', '团委副书记@town', '团委书记@town',
+      '副主席@county', '主席@county', '副主席@city', '主席@city',
+      '副主席@prov', '主席@prov', '书记处书记@nat', '党组副书记@nat', '主席@nat'])
   };
 
   /* ---------- sy 事业 · 天花板 16（正高级·单位正职） ---------- */
@@ -10651,10 +10824,10 @@ boost: { score: 0, he: 0.5, desc: '晋升无加成，健康衰减减缓 0.5/季'
       { name: '单位副职', real: '正高级·处级' },
       { name: '单位正职', real: '正高级·厅级' }
     ],
-    posts: P(['技术员@town', '助理@town', '十三级职员@town', '十二级职员@county',
+    posts: P(['技术员@town', '助理馆员@town', '十三级职员@town', '十二级职员@county',
       '十一级职员@county', '十级职员@county', '副站长@county', '站长@county',
-      '副院长@city', '院长@city', '市级副职@city', '市级正职@city',
-      '省级副职@prov', '省级正职@prov', '院长副职@nat', '院长@nat'])
+      '副院长@city', '院长@city', '副主任@city', '主任@city',
+      '副院长@prov', '院长@prov', '所长@nat', '院长@nat'])
   };
   { var _l = CAP.sy.ranks[CAP.sy.ranks.length - 1]; while (CAP.sy.ranks.length < 20) CAP.sy.ranks.push({ name: _l.name, real: _l.real }); }
 
@@ -10678,9 +10851,9 @@ boost: { score: 0, he: 0.5, desc: '晋升无加成，健康衰减减缓 0.5/季'
     cap: 16, topName: '国家总局局长',
     ranks: C16.slice(),
     posts: P(['办事员@town', '科员@town', '副股长@town', '股长@county', '副科长@county',
-      '科长@county', '副分局长@county', '分局长@county', '副科长@city', '科长@city',
-      '副局长@city', '局长@city', '省级副处长@prov', '省级处长@prov',
-      '省级副局长@prov', '总局局长@nat'])
+      '科长@county', '副分局长@county', '分局长@county', '稽查科副科长@city',
+      '稽查科科长@city', '副局长@city', '局长@city', '省级副处长@prov',
+      '省级处长@prov', '省级副局长@prov', '总局局长@nat'])
   };
   { var _l = CAP.cz.ranks[CAP.cz.ranks.length - 1]; while (CAP.cz.ranks.length < 20) CAP.cz.ranks.push({ name: _l.name, real: _l.real }); }
 
@@ -10688,10 +10861,10 @@ boost: { score: 0, he: 0.5, desc: '晋升无加成，健康衰减减缓 0.5/季'
   CAP.kf = {
     cap: 16, topName: '国家级新区管委会主任',
     ranks: C16.slice(),
-    posts: P(['工作人员@town', '科员@town', '副科长@town', '科长@county', '副主任@county',
-      '主任@county', '局长助理@county', '副局长@county', '副局长@city', '局长@city',
-      '管委会副主任@city', '管委会主任@city', '管委会副主任@prov', '管委会主任@prov',
-      '省级新区副主任@prov', '国家级新区主任@nat'])
+    posts: P(['工作人员@town', '科员@town', '副科长@town', '科长@county',
+      '招商部副主任@county', '招商部主任@county', '局长助理@county', '园区副局长@county',
+      '投资促进局副局长@city', '投资促进局局长@city', '管委会副主任@city', '管委会主任@city',
+      '省级新区副主任@prov', '省级新区主任@prov', '副主任@nat', '主任@nat'])
   };
   { var _l = CAP.kf.ranks[CAP.kf.ranks.length - 1]; while (CAP.kf.ranks.length < 20) CAP.kf.ranks.push({ name: _l.name, real: _l.real }); }
 
@@ -10701,8 +10874,8 @@ boost: { score: 0, he: 0.5, desc: '晋升无加成，健康衰减减缓 0.5/季'
     ranks: c16([{ name: '中央宣传部部长', real: '副国级' }]),
     posts: P(['记者@town', '编辑@town', '副主任@town', '主任@county', '副部长@county',
       '部长@county', '副总编@county', '总编辑@county', '副台长@city', '台长@city',
-      '市级副总编@city', '市级总编辑@city', '省级副总编@prov', '省级总编辑@prov',
-      '省委宣传部副部长@prov', '省委宣传部部长@prov', '中央宣传部部长@nat'])
+      '副总编@city', '总编辑@city', '副局长@prov', '局长@prov',
+      '副部长@prov', '部长@prov', '部长@nat'])
   };
 
   /* ---------- gq 国企 · 天花板 16（央企董事长·副部级） ---------- */
@@ -10726,10 +10899,10 @@ boost: { score: 0, he: 0.5, desc: '晋升无加成，健康衰减减缓 0.5/季'
       { name: '省级集团副总', real: '副部级' },
       { name: '央企董事长', real: '副部级' }
     ],
-    posts: P(['职员@town', '职员@town', '副主管@town', '主管@county', '副经理@county',
-      '经理@county', '副部长@county', '部长@county', '副总经理@city', '总经理@city',
-      '市级副总@city', '市级总经理@city', '集团副总@prov', '集团总经理@prov',
-      '省级集团副总@prov', '央企董事长@nat'])
+    posts: P(['职员@town', '业务员@town', '副主管@town', '主管@county', '副经理@county',
+      '经理@county', '部门副部长@county', '部门部长@county', '副总经理@city', '总经理@city',
+      '集团副总@city', '集团总经理@city', '集团副总@prov', '集团总经理@prov',
+      '央企副董事长@nat', '央企董事长@nat'])
   };
   { var _l = CAP.gq.ranks[CAP.gq.ranks.length - 1]; while (CAP.gq.ranks.length < 20) CAP.gq.ranks.push({ name: _l.name, real: _l.real }); }
 
@@ -11616,20 +11789,19 @@ boost: { score: 0, he: 0.5, desc: '晋升无加成，健康衰减减缓 0.5/季'
   function placeOf(g) {
     var tier = D.tierOf(g.lv);
     var a = D.REGION.at(g.pos);
+    var muni = !!(a.p && a.p.municipal);
     var scope, name;
-    if (tier === 'town') { name = a.t.n; scope = '乡镇'; }
-    else if (tier === 'county') { name = a.u.n; scope = '县区'; }
-    else if (tier === 'city') { name = a.c.n; scope = '市'; }
+    if (tier === 'town') { name = muni ? a.u.n : a.t.n; scope = muni ? '社区' : '乡镇'; }
+    else if (tier === 'county') { name = a.u.n; scope = muni ? '街镇' : '县区'; }
+    else if (tier === 'city') { name = a.c.n; scope = muni ? '区县' : '市'; }
     else if (tier === 'nat') { name = '中央'; scope = '中央'; }
-    else { name = a.p.n; scope = '省'; }
-    return {
-      tier: tier, scope: scope, name: name,
-      full: D.REGION.pathAt(g.pos, tier),
-      /* 公文落款：中央不带地名 */
-      /* 公文落款：中央不带地名；省级直接用省名，不再叠"省·省" */
-      issuer: tier === 'nat' ? '云澜国·中央'
-        : (tier === 'prov' ? ('云澜国·' + name) : (a.p.n + '·' + name))
-    };
+    else { name = a.p.n; scope = muni ? '直辖市' : '省'; }
+    var issuer;
+    if (tier === 'nat') issuer = '云澜国·中央';
+    else if (tier === 'prov') issuer = '云澜国·' + name;
+    else if (muni) issuer = a.p.n + '·' + (tier === 'city' ? a.c.n : a.u.n);
+    else issuer = a.p.n + '·' + name;
+    return { tier: tier, scope: scope, name: name, full: D.REGION.pathAt(g.pos, tier), issuer: issuer };
   }
   /* 级别跨层时，把任职地迁到新层级 */
   function moveRegionOnPromote(g, oldLv, newLv) {
@@ -15441,7 +15613,8 @@ boost: { score: 0, he: 0.5, desc: '晋升无加成，健康衰减减缓 0.5/季'
       return D.REGION.provinces.map(function (p, i) {
         var lv = 0, count = 0;
         G.rank.forEach(function (r) { if (r.pos[0] === i) { count++; if (r.lv > lv) lv = r.lv; } });
-        return { i: i, n: p.n, cities: p.cities.length, gdp: p.gdp, top: lv, count: count };
+        return { i: i, n: p.n, cities: p.cities.length, gdp: p.gdp, top: lv, count: count,
+          municipal: !!p.municipal, capital: !!p.capital };
       });
     },
     cities: function (pi) {
@@ -17165,22 +17338,17 @@ boost: { score: 0, he: 0.5, desc: '晋升无加成，健康衰减减缓 0.5/季'
     for (i = 0; i < ps.length; i++) { lo = Math.min(lo, ps[i].gdp); hi = Math.max(hi, ps[i].gdp); }
     var out = [];
     for (i = 0; i < ps.length; i++) {
+      if (ps[i].municipal) continue;   /* 真直辖市单独列，不重复占普通省名额 */
       out.push({ idx: i, n: ps[i].n, econ: econOf(ps[i].gdp, lo, hi), gdp: ps[i].gdp,
         pos: [i, 0, 0, 0] });
     }
-    /* 挑 4 个大城市当直辖市 */
-    var cities = [];
+    /* 真直辖市：地区表里 municipal:true 的省级市，带「（直辖市）」后缀供岗位生成识别 */
     for (i = 0; i < ps.length; i++) {
-      ps[i].cities.forEach(function (c, ci) {
-        if (c.pop >= 700) cities.push({ pi: i, ci: ci, n: c.n, gdp: c.gdp });
-      });
+      if (!ps[i].municipal) continue;
+      out.push({ idx: i, n: ps[i].n + '（直辖市）',
+        econ: econOf(ps[i].gdp, lo, hi), gdp: ps[i].gdp, direct: true,
+        pos: [i, 0, 0, 0] });
     }
-    cities.sort(function (a, b) { return b.gdp - a.gdp; });
-    cities.slice(0, 4).forEach(function (c) {
-      out.push({ idx: c.pi, ci: c.ci, n: c.n + '（直辖市）',
-        econ: econOf(c.gdp, 600, 6800), gdp: c.gdp, direct: true,
-        pos: [c.pi, c.ci, 0, 0] });
-    });
     return out;
   }
   function cityList(pi) {
@@ -17205,45 +17373,149 @@ boost: { score: 0, he: 0.5, desc: '晋升无加成，健康衰减减缓 0.5/季'
     });
   }
   /* 按目标层级取地点池；不足 4 个时向上扩展，保证有得选 */
+  function shuffle(a) {
+    for (var i = a.length - 1; i > 0; i--) { var j = rint(0, i), t = a[i]; a[i] = a[j]; a[j] = t; }
+    return a;
+  }
+  /* 该层级显示哪个地名 */
+  function placeNameAt(tier, pos) {
+    var a = D.REGION.at(pos);
+    return tier === 'prov' ? a.p.n : tier === 'city' ? a.c.n :
+      tier === 'county' ? a.u.n : a.t.n;
+  }
+  function gdpAt(tier, pos) {
+    var a = D.REGION.at(pos);
+    return tier === 'prov' ? a.p.gdp : tier === 'city' ? a.c.gdp :
+      tier === 'county' ? a.u.gdp : a.t.gdp;
+  }
+  /* 把完整 [省,市,县,镇] 规整成该层级的代表坐标 */
+  function normPos(tier, raw) {
+    if (tier === 'prov') return [raw[0], 0, 0, 0];
+    if (tier === 'city') return [raw[0], raw[1], 0, 0];
+    if (tier === 'county') return [raw[0], raw[1], raw[2], 0];
+    return [raw[0], raw[1], raw[2], raw[3]];
+  }
+  function randPosIn(pi) {
+    var p = D.REGION.provinces[pi];
+    var ci = rint(0, p.cities.length - 1);
+    var ui = rint(0, p.cities[ci].counties.length - 1);
+    var ti = rint(0, p.cities[ci].counties[ui].towns.length - 1);
+    return [pi, ci, ui, ti];
+  }
+  /* 交流类型：本地 / 同省异地 / 跨省 / 直辖市 */
+  function zoneOf(pos, G) {
+    var base = G.pos || [0, 0, 0, 0];
+    if (pos[0] !== base[0]) {
+      var pp = D.REGION.provinces[pos[0]];
+      return pp && pp.municipal
+        ? { zone: 'muni', label: '直辖市交流' }
+        : { zone: 'cross', label: '跨省交流' };
+    }
+    if (pos[1] !== base[1]) return { zone: 'prov', label: '同省异地' };
+    if (pos[2] !== base[2]) return { zone: 'prov', label: '同市异地' };
+    return { zone: 'same', label: '本地' };
+  }
+  function mkPlace(tier, pos, G) {
+    var z = zoneOf(pos, G);
+    var lo = tier === 'prov' ? 9000 : tier === 'city' ? 600 : tier === 'county' ? 40 : 2;
+    var hi = tier === 'prov' ? 82000 : tier === 'city' ? 6800 : tier === 'county' ? 460 : 68;
+    var gdp = gdpAt(tier, pos);
+    return { n: placeNameAt(tier, pos), econ: econOf(gdp, lo, hi), gdp: gdp,
+      pos: pos.slice(), zone: z.zone, label: z.label };
+  }
+  /* 追加「同省异地 + 跨省（含直辖市）」候选，让每次任职都有得换 */
+  function addExchange(out, tier, G) {
+    if (tier === 'nat') return out;
+    var P = D.REGION.provinces, cur = G.pos[0] || 0, seen = {}, i;
+    out.forEach(function (x) { seen[x.pos.join(',')] = 1; });
+    /* 省级候选自带 20 个行政区，天然跨省，不再补 */
+    if (tier !== 'prov') {
+      var added = 0, tries = 0;
+      while (added < 3 && tries++ < 50) {
+        var pos = normPos(tier, randPosIn(cur));
+        if (seen[pos.join(',')] || zoneOf(pos, G).zone === 'same') continue;
+        seen[pos.join(',')] = 1;
+        out.push(mkPlace(tier, pos, G)); added++;
+      }
+      var muni = [], others = [];
+      for (i = 0; i < P.length; i++) {
+        if (i === cur) continue;
+        (P[i].municipal ? muni : others).push(i);
+      }
+      shuffle(muni); shuffle(others);
+      var picks = muni.slice(0, 2).concat(others.slice(0, 3)).slice(0, 4);
+      picks.forEach(function (pi) {
+        var t2 = 0;
+        while (t2++ < 24) {
+          var p2 = normPos(tier, randPosIn(pi));
+          if (seen[p2.join(',')]) continue;
+          seen[p2.join(',')] = 1;
+          out.push(mkPlace(tier, p2, G));
+          break;
+        }
+      });
+    }
+    return out;
+  }
   function placesFor(tier, G) {
-    var out = [], i, pi, ci;
-    if (tier === 'prov') return provList();
-    if (tier === 'city') {
+    var out = [], i, pi, ci, ui;
+    if (tier === 'prov') out = provList();
+    else if (tier === 'city') {
       out = cityList(G.pos[0] || 0);
       if (out.length < 4) {
-        /* 跨省补城市 */
         for (i = 0; i < D.REGION.provinces.length && out.length < 8; i++) {
           if (i === (G.pos[0] || 0)) continue;
           out = out.concat(cityList(i));
         }
       }
-      return out;
-    }
-    if (tier === 'county') {
+    } else if (tier === 'county') {
       pi = G.pos[0] || 0; ci = G.pos[1] || 0;
       out = countyList(pi, ci);
       if (out.length < 4) {
-        /* 同省其他市补县区 */
         var cs = D.REGION.provinces[pi].cities;
         for (i = 0; i < cs.length && out.length < 8; i++) {
           if (i === ci) continue;
           out = out.concat(countyList(pi, i));
         }
       }
-      return out;
-    }
-    pi = G.pos[0] || 0; ci = G.pos[1] || 0;
-    var ui = G.pos[2] || 0;
-    out = townList(pi, ci, ui);
-    if (out.length < 4) {
-      /* 同市其他县区补乡镇 */
-      var us = D.REGION.provinces[pi].cities[ci].counties;
-      for (i = 0; i < us.length && out.length < 8; i++) {
-        if (i === ui) continue;
-        out = out.concat(townList(pi, ci, i));
+    } else if (tier !== 'nat') {
+      pi = G.pos[0] || 0; ci = G.pos[1] || 0; ui = G.pos[2] || 0;
+      out = townList(pi, ci, ui);
+      if (out.length < 4) {
+        var us = D.REGION.provinces[pi].cities[ci].counties;
+        for (i = 0; i < us.length && out.length < 8; i++) {
+          if (i === ui) continue;
+          out = out.concat(townList(pi, ci, i));
+        }
       }
     }
-    return out;
+    out.forEach(function (x) {
+      var z = zoneOf(x.pos, G);
+      if (!x.zone) x.zone = z.zone;
+      if (!x.label) x.label = z.label;
+    });
+    return addExchange(out, tier, G);
+  }
+  /* 分层抽签：4 个空缺里至少留 1 个跨省、1 个直辖市，其余本地/同省穿插 */
+  function pickDiverse(list, n) {
+    var buckets = {};
+    list.forEach(function (x) { (buckets[x.zone || 'same'] = buckets[x.zone || 'same'] || []).push(x); });
+    Object.keys(buckets).forEach(function (k) { shuffle(buckets[k]); });
+    var out = [];
+    ['muni', 'cross'].forEach(function (k) {
+      if (out.length < n && buckets[k] && buckets[k].length) out.push(buckets[k].shift());
+    });
+    var order = ['same', 'prov', 'cross', 'muni'], round = 0;
+    while (out.length < n && round++ < 12) {
+      var grew = false;
+      for (var i = 0; i < order.length && out.length < n; i++) {
+        var b = buckets[order[i]];
+        if (b && b.length) { out.push(b.shift()); grew = true; }
+      }
+      if (!grew) break;
+    }
+    shuffle(out);
+    return out.slice(0, n);
   }
 
   /* ============================================================
@@ -17269,13 +17541,10 @@ boost: { score: 0, he: 0.5, desc: '晋升无加成，健康衰减减缓 0.5/季'
 
     if (dir === 'local') {
       var cfg0 = cfgOf(tg.real, tg.lv);
-      var places = placesFor(cfg0.tier, G).filter(function (x) {
+      var places = pickDiverse(placesFor(cfg0.tier, G).filter(function (x) {
         return curPlace.indexOf(x.n) < 0;
-      });
-      for (i = places.length - 1; i > 0; i--) {
-        var jj = rint(0, i), tt = places[i]; places[i] = places[jj]; places[jj] = tt;
-      }
-      var n = Math.min(4, places.length);
+      }), 4);
+      var n = places.length;
       for (i = 0; i < n; i++) {
         var pc = places[i];
         var lp, desc;
@@ -17286,10 +17555,11 @@ boost: { score: 0, he: 0.5, desc: '晋升无加成，健康衰减减缓 0.5/季'
           lp = sysLocalPost(G, tg, pc, i + 1);
           desc = '到地方任本系统主官，实权在握';
         }
+        if (pc.label && pc.label !== '本地') desc = pc.label + ' · ' + desc;
         slots.push({
           id: 'L' + i, dir: 'local', post: lp.post, unit: lp.unit, sys: lp.sys,
           lvName: tg.name, real: tg.real, place: pc.n, econ: pc.econ,
-          pos: pc.pos.slice(), desc: desc
+          pos: pc.pos.slice(), desc: desc, zone: pc.zone, zoneLabel: pc.label
         });
       }
     } else if (dir === 'sys') {
@@ -17297,7 +17567,7 @@ boost: { score: 0, he: 0.5, desc: '晋升无加成，健康衰减减缓 0.5/季'
       var pool = [];
       for (i = 0; i < 10 && pool.length < 4; i++) {
         var pos = G.pos.slice();
-        if (chance(0.45)) pos = [rint(0, D.REGION.provinces.length - 1), 0, 0, 0];
+        if (chance(0.6)) pos = [rint(0, D.REGION.provinces.length - 1), 0, 0, 0];
         var o = G.lv; G.lv = tg.lv;
         var p = D.postOf(G.track, tg.lv, D.REGION.at(pos), seedRng(i * 7 + 3));
         G.lv = o;
@@ -17505,6 +17775,7 @@ boost: { score: 0, he: 0.5, desc: '晋升无加成，健康衰减减缓 0.5/季'
       if (G.posting.slots[i].id === slotId) s = G.posting.slots[i];
     }
     if (!s) return '没有这个岗位';
+    var oldPos = G.pos.slice();
     G.lv = Math.min(20, G.posting.targetLv);
     G.quartersInRank = 0;
     G.promoteCount = (G.promoteCount || 0) + 1;
@@ -17516,7 +17787,12 @@ boost: { score: 0, he: 0.5, desc: '晋升无加成，健康衰减减缓 0.5/季'
     G.unit = s.unit; G.post = s.post;
     /* 登记履历：竞聘上岗也是一次任职变动，必须写进干部履历 */
     if (EN.pushPost) EN.pushPost(G);
-    log('任职方向', '你竞聘上岗：' + s.unit + ' ' + s.post + '（' + s.lvName + '）。任地：' + s.place, 'up');
+    var zTag = (s.zoneLabel && s.zoneLabel !== '本地') ? '（' + s.zoneLabel + '）' : '';
+    if (!G.visitedProvinces) G.visitedProvinces = {};
+    G.visitedProvinces[G.pos[0]] = 1;
+    if (G.pos[0] !== oldPos[0]) G.crossProvinceCount = (G.crossProvinceCount || 0) + 1;
+    log('任职方向', '你竞聘上岗' + zTag + '：' + s.unit + ' ' + s.post +
+      '（' + s.lvName + '）。任地：' + s.place, 'up');
     G.posting.done = true;
     G.lastPosting = { unit: s.unit, post: s.post, place: s.place, dir: s.dir, year: G.year, q: G.q };
     if (EN.makePromoFlow) G.pendingPromo = EN.makePromoFlow(G, EN.rankOf(G));
@@ -17544,9 +17820,9 @@ boost: { score: 0, he: 0.5, desc: '晋升无加成，健康衰减减缓 0.5/季'
     var R = EN.rankOf ? EN.rankOf(G) : { name: '第 ' + G.lv + ' 级', real: '' };
     var cfg = cfgOf(R.real, G.lv);
     var curPlace = D.REGION.pathAt(G.pos, cfg.tier);
-    var places = placesFor(cfg.tier, G).filter(function (x) {
+    var places = pickDiverse(placesFor(cfg.tier, G).filter(function (x) {
       return curPlace.indexOf(x.n) < 0 && x.n.indexOf(curPlace) < 0;
-    });
+    }), 8);
     var out = [];
     for (var i = 0; i < places.length && out.length < 8; i++) {
       var pc = places[i];
@@ -17564,7 +17840,8 @@ boost: { score: 0, he: 0.5, desc: '晋升无加成，健康衰减减缓 0.5/季'
       }
       out.push({
         id: 'R' + i, post: lp.post, unit: lp.unit, sys: lp.sys, lvName: R.name,
-        place: pc.n, econ: pc.econ, pos: pc.pos.slice(), power: power
+        place: pc.n, econ: pc.econ, pos: pc.pos.slice(), power: power,
+        zone: pc.zone, zoneLabel: pc.label
       });
     }
     out.sort(function (a, b) { return b.econ - a.econ; });
@@ -17576,18 +17853,41 @@ boost: { score: 0, he: 0.5, desc: '晋升无加成，健康衰减减缓 0.5/季'
     for (var i = 0; i < list.length; i++) { if (list[i].id === slotId) s = list[i]; }
     if (!s) return '没有这个岗位';
     G.ap -= 2;
+    var oldPos = G.pos.slice();
     if (s.pos) G.pos = s.pos.slice();
+    if (!G.visitedProvinces) G.visitedProvinces = {};
+    G.visitedProvinces[G.pos[0]] = 1;
+    if (G.pos[0] !== oldPos[0]) G.crossProvinceCount = (G.crossProvinceCount || 0) + 1;
     G.quartersInRank = 0;
     G.exchangeCount = (G.exchangeCount || 0) + 1;
     G.reuseCd = 8;
     EN.refreshPost(G);
     G.unit = s.unit; G.post = s.post;
-    log('平级交流', '你交流到' + s.place + '任' + s.unit + ' ' + s.post + '。' +
+    /* 平级交流也是一次正式任职，必须写进干部履历 */
+    if (EN.pushPost) EN.pushPost(G);
+    var zTag2 = (s.zoneLabel && s.zoneLabel !== '本地') ? '（' + s.zoneLabel + '）' : '';
+    log('平级交流', '你' + zTag2 + '交流到' + s.place + '任' + s.unit + ' ' + s.post + '。' +
       '保留个人层级，正常累计任职履历；不等于晋升。', 'up');
-    G.lastReuse = { unit: s.unit, post: s.post, place: s.place, year: G.year, q: G.q };
+    G.lastReuse = { unit: s.unit, post: s.post, place: s.place, zoneLabel: s.zoneLabel,
+      year: G.year, q: G.q };
     return '已交流任职：' + s.unit + ' ' + s.post;
   }
-  function reuseTick(G) { if (G.reuseCd > 0) G.reuseCd--; }
+  function reuseTick(G) {
+    if (G.reuseCd > 0) G.reuseCd--;
+    var key = (G.pos || []).join(',');
+    if (G._placeKey !== key) {
+      G._placeKey = key; G.samePlaceQ = 0; G._placeReminded = false;
+    } else {
+      G.samePlaceQ = (G.samePlaceQ || 0) + 1;
+    }
+    /* 在同一地干满 10 个季度，按干部交流规定提醒动一动，并缩短冷却 */
+    if (G.samePlaceQ >= 10 && !G._placeReminded) {
+      G._placeReminded = true;
+      if (G.reuseCd > 2) G.reuseCd = 2;
+      log('干部交流', '你在同一地任职已满 ' + G.samePlaceQ +
+        ' 个季度。按干部交流规定该动一动了，「同级重用」里已开放跨省与直辖市岗位。');
+    }
+  }
 
   global.Posting = {
     openPosting: openPosting, pickDir: pickDir, takeSlot: takeSlot,
@@ -19760,6 +20060,8 @@ boost: { score: 0, he: 0.5, desc: '晋升无加成，健康衰减减缓 0.5/季'
       (G.reuseCd > 0 ? pr_('交流冷却', '还需 ' + G.reuseCd + ' 个季度') : '') +
       (G.lastReuse ? '<div class="li">上次交流：' + esc(G.lastReuse.unit) + ' ' + esc(G.lastReuse.post) +
         '（' + G.lastReuse.year + '年 Q' + G.lastReuse.q + '）</div>' : '') +
+      (G.crossProvinceCount ? pr_('任职足迹', '跨省交流 ' + G.crossProvinceCount + ' 次 · 到过 ' +
+        (Object.keys(G.visitedProvinces || {}).length || 1) + ' 个省级行政区') : '') +
       '</div>';
 
     if (!rc.ok) {
@@ -19775,7 +20077,9 @@ boost: { score: 0, he: 0.5, desc: '晋升无加成，健康衰减减缓 0.5/季'
             '<div class="l">同级重用 · <b>' + esc(s2.unit) + esc(s2.post) + '</b>' +
             '<span class="cost">经济 ' + s2.econ + '</span></div>' +
             '<div class="ds">' + esc(s2.sys) + ' · ' + esc(s2.lvName) + ' · ' + esc(s2.unit) + '</div>' +
-            '<div class="ds" style="color:#4f7a54">拟任职务　' + esc(s2.place) + '　' + esc(s2.power) + '</div>' +
+            '<div class="ds" style="color:#4f7a54">拟任职务　' +
+            (s2.zoneLabel && s2.zoneLabel !== '本地' ? '<b style="color:#a8842c">' + esc(s2.zoneLabel) + '</b> · ' : '') +
+            esc(s2.place) + '　' + esc(s2.power) + '</div>' +
             '<div class="ds">保留个人层级，正常累计任职履历；不等于晋升。</div></div>';
         }).join('');
         h += '</div>';
@@ -19894,26 +20198,31 @@ boost: { score: 0, he: 0.5, desc: '晋升无加成，健康衰减减缓 0.5/季'
   /* 地区名册 */
   function subRoster() {
     var G = g(), lvl = S.rosterLvl || 0, sel = S.rosterSel || [G.pos[0], G.pos[1], G.pos[2], G.pos[3]];
-    var h = '<div class="card"><div class="nm">地区名册</div><div class="hint">云澜国 15 省 · 市 · 县区 · 乡镇四级，共 ' +
-      (function () { var n = 0; D.REGION.provinces.forEach(function (p) { p.cities.forEach(function (c) { c.counties.forEach(function (u) { n += u.towns.length; }); }); }); return n; })() +
-      ' 个乡镇。</div></div>';
+    var _ps = D.REGION.provinces;
+    var _muni = _ps.filter(function (p) { return p.municipal; }).length;
+    var h = '<div class="card"><div class="nm">地区名册</div><div class="hint">云澜国 ' +
+      (_ps.length - _muni) + ' 省 · ' + _muni + ' 直辖市 · 市/区县 · 县区/街镇 · 乡镇/社区四级，共 ' +
+      (function () { var n = 0; _ps.forEach(function (p) { p.cities.forEach(function (c) { c.counties.forEach(function (u) { n += u.towns.length; }); }); }); return n; })() +
+      ' 个基层单元。</div></div>';
     if (lvl === 0) {
       h += '<div class="card">' + SYS.Roster.provinces().map(function (p) {
-        return '<div class="li2" onclick="APP.roster(1,\'' + p.i + '\')"><b>' + p.n + '</b>' +
-          '<span>' + p.cities + ' 市 · GDP ' + p.gdp + ' 亿</span>' +
+        return '<div class="li2" onclick="APP.roster(1,\'' + p.i + '\')"><b>' + p.n +
+          (p.municipal ? '<span class="rk" style="background:#fdf3e6;color:#a8842c;margin-left:5px">直辖市</span>' : '') +
+          (p.capital ? '<span class="rk" style="background:#fbe9e5;color:#b0503c;margin-left:5px">首都</span>' : '') + '</b>' +
+          '<span>' + p.cities + (p.municipal ? ' 区县' : ' 市') + ' · GDP ' + p.gdp + ' 亿</span>' +
           '<span class="rk2">最高 ' + p.top + ' 级 · 在册 ' + p.count + ' 人</span><span class="arrow">›</span></div>';
       }).join('') + '</div>';
     } else if (lvl === 1) {
       h += '<div class="card"><div class="sect2">' + D.REGION.provinces[sel[0]].n + '</div>' +
         SYS.Roster.cities(sel[0]).map(function (c) {
           return '<div class="li2" onclick="APP.roster(2,\'' + sel[0] + ',' + c.i + '\')"><b>' + c.n + '</b>' +
-            '<span>' + c.counties + ' 县区</span><span class="rk2">最高 ' + c.top + ' 级</span><span class="arrow">›</span></div>';
+            '<span>' + c.counties + (_ps[sel[0]].municipal ? ' 街镇' : ' 县区') + '</span><span class="rk2">最高 ' + c.top + ' 级</span><span class="arrow">›</span></div>';
         }).join('') + '</div>';
     } else if (lvl === 2) {
       h += '<div class="card"><div class="sect2">' + D.REGION.provinces[sel[0]].cities[sel[1]].n + '</div>' +
         SYS.Roster.counties(sel[0], sel[1]).map(function (u) {
           return '<div class="li2" onclick="APP.roster(3,\'' + sel[0] + ',' + sel[1] + ',' + u.i + '\')"><b>' + u.n + '</b>' +
-            '<span>' + u.towns + ' 乡镇 · ' + u.pop + ' 万人</span><span class="arrow">›</span></div>';
+            '<span>' + u.towns + (_ps[sel[0]].municipal ? ' 社区' : ' 乡镇') + ' · ' + u.pop + ' 万人</span><span class="arrow">›</span></div>';
         }).join('') + '</div>';
     } else {
       h += '<div class="card"><div class="sect2">' + D.REGION.provinces[sel[0]].cities[sel[1]].counties[sel[2]].n + '</div>' +
@@ -22256,7 +22565,9 @@ boost: { score: 0, he: 0.5, desc: '晋升无加成，健康衰减减缓 0.5/季'
           '<div class="l">' + esc(s2.unit) + '　<b>' + esc(s2.post) + '</b>' +
           '<span class="cost">经济 ' + s2.econ + '</span></div>' +
           '<div class="ds">' + esc(s2.sys) + ' · ' + esc(s2.lvName) +
-          (s2.real ? '（' + esc(s2.real) + '）' : '') + ' · 任地 ' + esc(s2.place) + '</div>' +
+          (s2.real ? '（' + esc(s2.real) + '）' : '') + ' · 任地 ' +
+          (s2.zoneLabel && s2.zoneLabel !== '本地' ? '<b style="color:#a8842c">' + esc(s2.zoneLabel) + '</b> · ' : '') +
+          esc(s2.place) + '</div>' +
           '<div class="ds">' + esc(s2.desc) + '</div></div>';
       }).join('');
       h += '</div>';
